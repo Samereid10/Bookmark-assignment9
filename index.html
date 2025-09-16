@@ -1,0 +1,90 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookMark</title>
+    <!-- Font Awesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+     <!-- Google Fonts -->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- ============Google Font============= -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Righteous&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- ====================== -->
+     <!-- Bootstrap style -->
+      <link rel="stylesheet" href="CSS/bootstrap.min.css">
+      <!-- Main style -->
+       <link rel="stylesheet" href="CSS/style.css">
+
+ </head>
+<body>
+    
+        
+      <div class="container py-5">
+    <!-- Title -->
+    <h1 class="text-center mb-3"><span>Bookmark</span></h1>
+    <p>..............................................................................................................................................................................................................................................................................................</p>
+    <p class="text-center section-title">
+      <i  class="fa-solid fa-bookmark"></i></i> Bookmark your favorite sites <i class="fa-solid fa-bookmark"></i>
+    </p>
+
+    <!-- Form -->
+    <div class="mb-3">
+      <label class="form-label fw-bold"><i class="fa-solid fa-bookmark"></i> Site Name</label>
+      <input type="text" id="siteName" class="form-control" placeholder="Bookmark Name">
+    </div>
+    <div class="mb-3">
+      <label class="form-label fw-bold"><i class="fa-solid fa-link"></i> Site URL</label>
+      <input type="text" id="siteURL" class="form-control" placeholder="Website URL">
+    </div>
+    <div class="text-center">
+      <button class="btn submit-btn text-white px-4" onclick="addBookmark()">Add Bookmark</button>
+    </div>
+
+    <p>................................................................................................................................................................................................................................................................................................</p>
+
+    <!-- Table -->
+    <table class="table mt-4">
+      <thead class="table-light">
+        <tr>
+          <th>Index</th>
+          <th>Website Name</th>
+          <th>Visit</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody id="bookmarkList"></tbody>
+    </table>
+  </div>
+
+  <!-- Modal (Validation) -->
+  <div class="modal fade" id="validationModal" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header bg-danger text-white">
+          <h5 class="modal-title">Invalid Input</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p>Please follow the rules below:</p>
+          <ul>
+            <li>Site name must contain at least 3 characters</li>
+            <li>Site URL must be a valid one</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+    
+     <!-- BootS -->
+
+
+     <script src="JS/bootstrap.bundle.min.js"></script>
+    <!-- Main script -->
+     <script src="JS/Main.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+ body {
+      background: #F7ECDE;
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+       font-family: pacifico, cursive;
+       color:#352E28;
+       font-size: 50px;
+       font-weight: 500;
+    }
+    
+    h1 span {
+      /* background: #f4c542; */
+      padding: 0 5px;
+    }
+    /* .section-title {
+      color: #5a9f47;
+      font-weight: bold;
+    } */
+    .submit-btn {
+      background: #c44c29;
+      border: none;
+    }
+    .submit-btn:hover {
+      background: #a63c20;
+    }
+    table th {
+      text-align: center;
+    }
+    table td {
+      vertical-align: middle;
+      text-align: center;
+    }
+    .section-title{
+        font-family: Righteous,cursive;
+        font-size: 25px;
+        color: #95AA4E;
+        font-weight: 500;
+    }
